@@ -1,16 +1,62 @@
-# React + Vite
+# GitHub User Card
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A minimal React + Vite app that lets you search a GitHub username and instantly see a clean, card-style profile with avatar, bio, and key stats (public repos, followers, following). Built for speed and simplicity.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+- 🔎 **Search by username** (e.g., `octocat`)
+- 👤 **Profile card** with avatar, name, login, bio
+- 📊 **Quick stats**: public repos • followers • following
+- 🔗 Helpful links: GitHub profile, blog/website (if available)
+- ⚠️ **Error handling** for invalid/empty usernames
+- ⚡ Built with **React + Vite** for fast dev experience
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+> Data is fetched from the public GitHub API: `https://api.github.com/users/<username>`.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🧰 Tech Stack
+
+- **React 18**
+- **Vite**
+- Plain **CSS** (easy to style)
+- Bootsrap for styling 
+
+---
+
+## 📁 Project Structure
+
+Github_UserCard/
+├─ public/
+│ └─ favicon.svg
+├─ src/
+│ ├─ components/
+│ │ ├─ Searchbox.jsx
+│ │ └─ UserCard.jsx
+│ ├─ App.jsx
+│ ├─ main.jsx
+│ └─ styles.css # or index.css (depending on your file names)
+├─ index.html
+├─ package.json
+├─ vite.config.js
+└─ README.md
+
+> Component names are based on the repository code you’ve used (`Searchbox`, `UserCard`). Adjust file names here if yours differ.
+
+---
+
+## 🚀 Getting Started
+
+### 1) Clone & install
+
+```bash
+git clone https://github.com/dev-priyanshipatel/Github_UserCard.git
+cd Github_UserCard
+npm install
+
+2) Run locally
+npm run dev
+
+

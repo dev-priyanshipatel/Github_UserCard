@@ -8,7 +8,7 @@ const Searchbox = ({fetchUserData}) => {
         id="input-user"
         />
 
-      <button onClick={fetchUserData} className="btn btn-primary search-btn">
+      <button onClick={fetchUserData} className="btn text-white search-btn bg-color">
         Search
       </button>
     </div>

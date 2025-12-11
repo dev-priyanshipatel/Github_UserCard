@@ -17,7 +17,6 @@ const App = () => {
             alert("Invalid username");
             return;
           };
-          console.log(data)
 
           setuserData(data);
         }
@@ -38,7 +37,7 @@ const App = () => {
   return (
     <div className="bg-wrapper">
       <div className="container"> 
-        <h1 className="text-center text-white py-3">Github Usercard</h1>
+        <h1 className="text-center py-3 title-color fw-semibold">Github Usercard</h1>
         <div className="d-flex flex-column justify-content-center align-items-center p-3">
           <Searchbox  fetchUserData = {fetchUserData} />
           <UserCard 
